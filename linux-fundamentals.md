@@ -100,8 +100,18 @@ find / -perm -4000 -type f 2>/dev/null
 
 ### Результат на моей системе
 
-```
-(вставь сюда 5–10 строк из своего вывода)
+```/usr/bin/fusermount3
+/usr/bin/mount
+/usr/bin/newgrp
+/usr/bin/pkexec
+/usr/bin/su
+/usr/bin/umount
+/usr/bin/vmware-user-suid-wrapper
+/usr/bin/chfn
+/usr/bin/chsh
+/usr/bin/gpasswd
+/usr/bin/passwd
+/usr/bin/ntfs-3g
 ```
 
 ### Анализ
